@@ -3,7 +3,7 @@
   "licence": "US federal government work - public domain (17 U.S.C. §105)",
   "kind": "operational_live_reference",
   "note": "Limited to the 13 US states/territories bordering Canada. Percent-contained is NIFC's own containment metric, not a status code.",
-  "generatedAt": "2026-12-01T00:54:36.110Z",
+  "generatedAt": "2026-12-01T20:23:02.360Z",
   "points": [
     {
       "fireNumber": "2026-WAOWF-260664",
@@ -20,7 +20,7 @@
       "fireNumber": "2026-MTLNF-260544",
       "name": "RX D5 ABLT Piles",
       "state": "MT",
-      "hectares": 55.4,
+      "hectares": 67.6,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-10-29T13:31:00.000Z",
@@ -37,17 +37,6 @@
       "discoveryDate": "2026-11-01T17:15:00.000Z",
       "lat": 44.330592038888476,
       "lon": -71.031283701987
-    },
-    {
-      "fireNumber": "2026-IDIPF-000697",
-      "name": "Silver",
-      "state": "ID",
-      "hectares": 1049.4,
-      "percentContained": 100,
-      "cause": "Natural",
-      "discoveryDate": "2026-08-23T16:26:00.000Z",
-      "lat": 48.628873296676296,
-      "lon": -116.66029713969402
     },
     {
       "fireNumber": "2026-IDPAF-265836",
@@ -75,7 +64,7 @@
       "fireNumber": "2026-MTLNF-260556",
       "name": "RX D5 Henry Deemer",
       "state": "MT",
-      "hectares": 22.3,
+      "hectares": 28.3,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-11-03T14:46:00.000Z",
@@ -127,17 +116,6 @@
       "lon": -113.92434604619162
     },
     {
-      "fireNumber": "2026-IDSIS-265822",
-      "name": "Round Ferry 2026 RX",
-      "state": "ID",
-      "hectares": 97.1,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-10-28T15:33:56.000Z",
-      "lat": 44.31337302873561,
-      "lon": -116.053046108252
-    },
-    {
       "fireNumber": "2026-WAGPF-001358",
       "name": "El Tigre Piles RX - South",
       "state": "WA",
@@ -147,17 +125,6 @@
       "discoveryDate": "2026-11-16T23:12:11.000Z",
       "lat": 45.86167254603439,
       "lon": -122.0825644602096
-    },
-    {
-      "fireNumber": "2026-MTNCA-000792",
-      "name": "Tie Creek",
-      "state": "MT",
-      "hectares": 67.6,
-      "percentContained": 100,
-      "cause": "Human",
-      "discoveryDate": "2026-09-05T21:32:09.000Z",
-      "lat": 45.46584000977768,
-      "lon": -106.5119552933814
     },
     {
       "fireNumber": "2026-MTBRF-000428",
@@ -180,28 +147,6 @@
       "discoveryDate": "2026-11-17T16:01:38.000Z",
       "lat": 44.975006049980394,
       "lon": -116.4090132981
-    },
-    {
-      "fireNumber": "2026-IDIPF-000730",
-      "name": "Dudley",
-      "state": "ID",
-      "hectares": 323.8,
-      "percentContained": 100,
-      "cause": "Natural",
-      "discoveryDate": "2026-08-26T16:44:00.000Z",
-      "lat": 47.53942329797733,
-      "lon": -115.92078073892533
-    },
-    {
-      "fireNumber": "2026-IDIPF-000702",
-      "name": "Parker Lake",
-      "state": "ID",
-      "hectares": 619.6,
-      "percentContained": 100,
-      "cause": "Natural",
-      "discoveryDate": "2026-08-23T18:46:00.000Z",
-      "lat": 48.870139316782854,
-      "lon": -116.62471419267878
     },
     {
       "fireNumber": "2026-MTLG14-000775",
@@ -284,7 +229,7 @@
       "fireNumber": "2026-MTMFD-260600",
       "name": "RX MFD Cow Saddle Landings",
       "state": "MT",
-      "hectares": 20.2,
+      "hectares": 30.4,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-11-19T16:32:40.000Z",
@@ -303,21 +248,10 @@
       "lon": -117.25107322252703
     },
     {
-      "fireNumber": "2026-MTMFD-260602",
-      "name": "RX MFD Wild Cow Piles",
-      "state": "MT",
-      "hectares": 10.1,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-11-21T15:31:22.000Z",
-      "lat": 46.97955648755541,
-      "lon": -113.63089615815069
-    },
-    {
       "fireNumber": "2026-MTLNF-260572",
       "name": "RX D5 Swampy Moth",
       "state": "MT",
-      "hectares": 17,
+      "hectares": 29.1,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-11-09T16:51:24.000Z",
@@ -334,28 +268,6 @@
       "discoveryDate": "2026-11-13T15:41:07.000Z",
       "lat": 46.05613861469753,
       "lon": -121.53143141304692
-    },
-    {
-      "fireNumber": "2026-IDNCF-000488",
-      "name": "Swamp",
-      "state": "ID",
-      "hectares": 18.2,
-      "percentContained": null,
-      "cause": "Natural",
-      "discoveryDate": "2026-08-28T01:37:08.000Z",
-      "lat": 46.40945633719903,
-      "lon": -114.66788024749161
-    },
-    {
-      "fireNumber": "2026-WACOF-002227",
-      "name": "3R RX - PASS MP",
-      "state": "WA",
-      "hectares": 23.5,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-22T15:37:00.000Z",
-      "lat": 48.58960710438197,
-      "lon": -118.4023984580988
     },
     {
       "fireNumber": "2026-MTMFD-260607",
@@ -876,7 +788,7 @@
     },
     {
       "fireNumber": "2026-IDNCF-000651",
-      "name": "RX - North Side Powell Unit 15 - PWRD",
+      "name": "RX North Side Powell Unit 15 - PWRD",
       "state": "ID",
       "hectares": 7.7,
       "percentContained": null,
@@ -895,6 +807,171 @@
       "discoveryDate": "2026-11-16T19:53:25.000Z",
       "lat": 45.850889209697385,
       "lon": -115.49786329615304
+    },
+    {
+      "fireNumber": "2026-NDFTA-000885",
+      "name": "Toad",
+      "state": "ND",
+      "hectares": 0.3,
+      "percentContained": null,
+      "cause": "Human",
+      "discoveryDate": "2026-12-01T03:00:00.000Z",
+      "lat": 47.97889696017985,
+      "lon": -98.87084280616767
+    },
+    {
+      "fireNumber": "2026-MTNWS-000647",
+      "name": "KU Foys Lake Blowdown RX",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-01T15:46:36.000Z",
+      "lat": 48.142016507804726,
+      "lon": -114.3420635628306
+    },
+    {
+      "fireNumber": "2026-MTNWS-000648",
+      "name": "KU Foothills 2 RX",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-01T15:59:02.000Z",
+      "lat": 48.16469654352238,
+      "lon": -114.01599350131274
+    },
+    {
+      "fireNumber": "2026-MTFNF-000649",
+      "name": "TL GNA Pete's Ridge RX",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-01T16:06:18.000Z",
+      "lat": 48.333436509275124,
+      "lon": -114.46724363324932
+    },
+    {
+      "fireNumber": "2026-WASES-260949",
+      "name": "CAMAS PILES RX",
+      "state": "WA",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-01T16:21:02.000Z",
+      "lat": 47.502570802105495,
+      "lon": -120.57432157871634
+    },
+    {
+      "fireNumber": "2026-MNSUF-003205",
+      "name": "Slither Piles RX",
+      "state": "MN",
+      "hectares": 42.5,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-11-25T18:26:03.000Z",
+      "lat": 47.53100848570503,
+      "lon": -91.41890758723153
+    },
+    {
+      "fireNumber": "2026-IDCDD-001056",
+      "name": "BLM RX PineSolo",
+      "state": "ID",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-01T16:36:06.000Z",
+      "lat": 47.44213625387988,
+      "lon": -116.27601378565133
+    },
+    {
+      "fireNumber": "2026-IDMCS-000648",
+      "name": "RX Crane Creek - MCS",
+      "state": "ID",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-10-26T18:05:06.000Z",
+      "lat": 46.3110062175878,
+      "lon": -115.78984644663555
+    },
+    {
+      "fireNumber": "2026-IDNCF-000647",
+      "name": "RX Sad/Horse/Island - MCRD",
+      "state": "ID",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-10-26T16:56:12.000Z",
+      "lat": 46.0265462292975,
+      "lon": -115.44339332111585
+    },
+    {
+      "fireNumber": "2026-IDSWS-001353",
+      "name": "RX MURRAY SCRIVER",
+      "state": "ID",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-01T17:51:54.000Z",
+      "lat": 44.229710021320265,
+      "lon": -116.05630509373225
+    },
+    {
+      "fireNumber": "2026-MTBUD-266510",
+      "name": "RX Tie Creek",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-01T18:28:56.000Z",
+      "lat": 45.829314441638864,
+      "lon": -113.08800581136103
+    },
+    {
+      "fireNumber": "2026-MNSUF-002957",
+      "name": "Chant Point Piles RX",
+      "state": "MN",
+      "hectares": 0.2,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-09-23T13:02:13.000Z",
+      "lat": 47.94195850205636,
+      "lon": -91.96156781553417
+    },
+    {
+      "fireNumber": "2026-IDCDD-001057",
+      "name": "BLM RX Mica Bay",
+      "state": "ID",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-01T18:39:29.000Z",
+      "lat": 47.594406203995284,
+      "lon": -116.85801393159066
+    },
+    {
+      "fireNumber": "2026-MNSUF-003189",
+      "name": "Cowboy Piles RX",
+      "state": "MN",
+      "hectares": 10.8,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-11-23T14:36:40.000Z",
+      "lat": 47.626841512693915,
+      "lon": -91.22652454451017
+    },
+    {
+      "fireNumber": "2026-WAGPF-001394",
+      "name": "Ames Piles Rx - North",
+      "state": "WA",
+      "hectares": 44.5,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-11-27T23:03:46.000Z",
+      "lat": 46.452164591297596,
+      "lon": -121.97778057116935
     }
   ]
 }
