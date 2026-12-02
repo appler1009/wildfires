@@ -3,7 +3,7 @@
   "licence": "US federal government work - public domain (17 U.S.C. §105)",
   "kind": "operational_live_reference",
   "note": "Limited to the 13 US states/territories bordering Canada. Percent-contained is NIFC's own containment metric, not a status code.",
-  "generatedAt": "2026-12-01T20:23:02.360Z",
+  "generatedAt": "2026-12-02T10:01:06.591Z",
   "points": [
     {
       "fireNumber": "2026-WAOWF-260664",
@@ -39,21 +39,10 @@
       "lon": -71.031283701987
     },
     {
-      "fireNumber": "2026-IDPAF-265836",
-      "name": "Sloans Point RX",
-      "state": "ID",
-      "hectares": 51.4,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-11-09T16:26:00.000Z",
-      "lat": 44.78155608500057,
-      "lon": -115.87498016090427
-    },
-    {
       "fireNumber": "2026-WACOF-002230",
       "name": "3R RX - ROCKY MP",
       "state": "WA",
-      "hectares": 246.9,
+      "hectares": 259,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-09-22T15:37:56.000Z",
@@ -116,17 +105,6 @@
       "lon": -113.92434604619162
     },
     {
-      "fireNumber": "2026-WAGPF-001358",
-      "name": "El Tigre Piles RX - South",
-      "state": "WA",
-      "hectares": 95.9,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-11-16T23:12:11.000Z",
-      "lat": 45.86167254603439,
-      "lon": -122.0825644602096
-    },
-    {
       "fireNumber": "2026-MTBRF-000428",
       "name": "RX D2 Tin Cup",
       "state": "MT",
@@ -136,17 +114,6 @@
       "discoveryDate": "2026-11-17T15:43:06.000Z",
       "lat": 46.00200634689083,
       "lon": -114.22368007582207
-    },
-    {
-      "fireNumber": "2026-IDSIS-265842",
-      "name": "North Skern Ton RX",
-      "state": "ID",
-      "hectares": 68.8,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-11-17T16:01:38.000Z",
-      "lat": 44.975006049980394,
-      "lon": -116.4090132981
     },
     {
       "fireNumber": "2026-MTLG14-000775",
@@ -240,7 +207,7 @@
       "fireNumber": "2026-WACOF-002338",
       "name": "NP RX - MILL CREEK GNA",
       "state": "WA",
-      "hectares": 120.6,
+      "hectares": 136.8,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-11-19T16:07:45.000Z",
@@ -323,17 +290,6 @@
       "discoveryDate": "2026-11-27T16:41:27.000Z",
       "lat": 46.800710470881405,
       "lon": -113.64842012379371
-    },
-    {
-      "fireNumber": "2026-MTSWS-260611",
-      "name": "Upper Marshall",
-      "state": "MT",
-      "hectares": 0,
-      "percentContained": null,
-      "cause": "Human",
-      "discoveryDate": "2026-11-29T19:04:48.000Z",
-      "lat": 47.26415651346797,
-      "lon": -113.60714621461491
     },
     {
       "fireNumber": "2026-NYNYS-000176",
@@ -768,7 +724,7 @@
       "fireNumber": "2026-MNSUF-003163",
       "name": "Echo Campground Piles RX",
       "state": "MN",
-      "hectares": 3.2,
+      "hectares": 4.9,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-11-06T14:03:26.000Z",
@@ -972,6 +928,50 @@
       "discoveryDate": "2026-11-27T23:03:46.000Z",
       "lat": 46.452164591297596,
       "lon": -121.97778057116935
+    },
+    {
+      "fireNumber": "2026-WAMSF-000713",
+      "name": "Beckler Pit Admin Rx",
+      "state": "WA",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-01T20:29:38.000Z",
+      "lat": 47.72950573252358,
+      "lon": -121.33418176027222
+    },
+    {
+      "fireNumber": "2026-WAMSF-000714",
+      "name": "Cashman Rx",
+      "state": "WA",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-01T20:34:52.000Z",
+      "lat": 47.72583872430169,
+      "lon": -121.407514771556
+    },
+    {
+      "fireNumber": "2026-MTFPA-000341",
+      "name": "Camperville",
+      "state": "MT",
+      "hectares": 0,
+      "percentContained": null,
+      "cause": "Human",
+      "discoveryDate": "2026-11-25T01:27:00.000Z",
+      "lat": 48.109643413040246,
+      "lon": -105.17926448074455
+    },
+    {
+      "fireNumber": "2026-MTLG18-266449",
+      "name": "LG18 6449",
+      "state": "MT",
+      "hectares": 1.2,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-09-12T19:29:29.000Z",
+      "lat": 45.061673354291415,
+      "lon": -113.27899570359924
     }
   ]
 }
