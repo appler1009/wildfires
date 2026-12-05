@@ -3,7 +3,7 @@
   "licence": "US federal government work - public domain (17 U.S.C. §105)",
   "kind": "operational_live_reference",
   "note": "Limited to the 13 US states/territories bordering Canada. Percent-contained is NIFC's own containment metric, not a status code.",
-  "generatedAt": "2026-12-04T20:15:28.957Z",
+  "generatedAt": "2026-12-05T19:49:37.494Z",
   "points": [
     {
       "fireNumber": "2026-WAOWF-260664",
@@ -325,17 +325,6 @@
       "lon": -116.05630509373225
     },
     {
-      "fireNumber": "2026-MTBUD-266510",
-      "name": "RX Tie Creek",
-      "state": "MT",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-01T18:28:56.000Z",
-      "lat": 45.829314441638864,
-      "lon": -113.08800581136103
-    },
-    {
       "fireNumber": "2026-IDCDD-001057",
       "name": "BLM RX Mica Bay",
       "state": "ID",
@@ -356,61 +345,6 @@
       "discoveryDate": "2026-11-27T23:03:46.000Z",
       "lat": 46.452164591297596,
       "lon": -121.97778057116935
-    },
-    {
-      "fireNumber": "2026-WAMSF-000713",
-      "name": "Beckler Pit Admin Rx",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-01T20:29:38.000Z",
-      "lat": 47.72950573252358,
-      "lon": -121.33418176027222
-    },
-    {
-      "fireNumber": "2026-WAMSF-000714",
-      "name": "Cashman Rx",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-01T20:34:52.000Z",
-      "lat": 47.72583872430169,
-      "lon": -121.407514771556
-    },
-    {
-      "fireNumber": "2026-MTLG18-266449",
-      "name": "LG18 6449",
-      "state": "MT",
-      "hectares": 1.2,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-12T19:29:29.000Z",
-      "lat": 45.061673354291415,
-      "lon": -113.27899570359924
-    },
-    {
-      "fireNumber": "2026-MTNWS-000652",
-      "name": "KU Ashley Schoolhouse RX",
-      "state": "MT",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-02T14:36:44.000Z",
-      "lat": 48.113216480578835,
-      "lon": -114.58181360487448
-    },
-    {
-      "fireNumber": "2026-MTNWS-000650",
-      "name": "SWN Point Pleasant RX",
-      "state": "MT",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-02T14:30:24.000Z",
-      "lat": 47.81600653527242,
-      "lon": -113.83101338322645
     },
     {
       "fireNumber": "2026-MTLNF-260615",
@@ -435,17 +369,6 @@
       "lon": -114.96420363102258
     },
     {
-      "fireNumber": "2026-AKKKS-260003",
-      "name": "2026 Royal Crest RX",
-      "state": "AK",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-29T18:21:00.000Z",
-      "lat": 60.48396874977165,
-      "lon": -149.49709254920876
-    },
-    {
       "fireNumber": "2026-MTCES-266405",
       "name": "Roe 2",
       "state": "MT",
@@ -468,28 +391,6 @@
       "lon": -123.87709822650929
     },
     {
-      "fireNumber": "2026-WAOLS-000131",
-      "name": "RX FOOTHILLS",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-02T16:22:04.000Z",
-      "lat": 48.05102451220441,
-      "lon": -123.47381618225319
-    },
-    {
-      "fireNumber": "2026-WAPCS-000238",
-      "name": "SCHMIDT CREEK SORTS RX",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-02T17:39:22.000Z",
-      "lat": 46.01782052207435,
-      "lon": -122.40067954388465
-    },
-    {
       "fireNumber": "2026-WAPCS-000239",
       "name": "TINES UP RX",
       "state": "WA",
@@ -499,28 +400,6 @@
       "discoveryDate": "2026-12-02T17:41:45.000Z",
       "lat": 46.00386153201383,
       "lon": -122.29753752460815
-    },
-    {
-      "fireNumber": "2026-WAPCS-000240",
-      "name": "FOUR SCORE RX",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-02T17:48:09.000Z",
-      "lat": 46.69960846267877,
-      "lon": -123.31454283645633
-    },
-    {
-      "fireNumber": "2026-PA05S-1796322896",
-      "name": "Bear Paw",
-      "state": "PA",
-      "hectares": 0,
-      "percentContained": null,
-      "cause": "Human",
-      "discoveryDate": "2026-12-02T17:45:00.000Z",
-      "lat": 40.46386390643419,
-      "lon": -78.0158205424861
     },
     {
       "fireNumber": "2026-MNSUF-002959",
