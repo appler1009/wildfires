@@ -3,7 +3,7 @@
   "licence": "US federal government work - public domain (17 U.S.C. §105)",
   "kind": "operational_live_reference",
   "note": "Limited to the 13 US states/territories bordering Canada. Percent-contained is NIFC's own containment metric, not a status code.",
-  "generatedAt": "2026-12-05T19:49:37.494Z",
+  "generatedAt": "2026-12-06T19:49:07.781Z",
   "points": [
     {
       "fireNumber": "2026-WAOWF-260664",
@@ -303,17 +303,6 @@
       "lon": -115.49786329615304
     },
     {
-      "fireNumber": "2026-WASES-260949",
-      "name": "CAMAS PILES RX",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-01T16:21:02.000Z",
-      "lat": 47.502570802105495,
-      "lon": -120.57432157871634
-    },
-    {
       "fireNumber": "2026-IDSWS-001353",
       "name": "RX MURRAY SCRIVER",
       "state": "ID",
@@ -323,17 +312,6 @@
       "discoveryDate": "2026-12-01T17:51:54.000Z",
       "lat": 44.229710021320265,
       "lon": -116.05630509373225
-    },
-    {
-      "fireNumber": "2026-IDCDD-001057",
-      "name": "BLM RX Mica Bay",
-      "state": "ID",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-01T18:39:29.000Z",
-      "lat": 47.594406203995284,
-      "lon": -116.85801393159066
     },
     {
       "fireNumber": "2026-WAGPF-001394",
@@ -347,28 +325,6 @@
       "lon": -121.97778057116935
     },
     {
-      "fireNumber": "2026-MTLNF-260615",
-      "name": "RX D5 Thompson Falls Admin Site",
-      "state": "MT",
-      "hectares": 2,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-02T14:47:00.000Z",
-      "lat": 47.601456362736606,
-      "lon": -115.3415966393994
-    },
-    {
-      "fireNumber": "2026-MTSWS-260616",
-      "name": "RX PLN Cherry Creek Unit",
-      "state": "MT",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-02T15:29:40.000Z",
-      "lat": 47.89350142402343,
-      "lon": -114.96420363102258
-    },
-    {
       "fireNumber": "2026-MTCES-266405",
       "name": "Roe 2",
       "state": "MT",
@@ -380,116 +336,6 @@
       "lon": -112.77826257559501
     },
     {
-      "fireNumber": "2026-WAOLP-000715",
-      "name": "Sol Duc Admin Pile RX",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-02T16:15:15.000Z",
-      "lat": 47.980005463701836,
-      "lon": -123.87709822650929
-    },
-    {
-      "fireNumber": "2026-WAPCS-000239",
-      "name": "TINES UP RX",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-02T17:41:45.000Z",
-      "lat": 46.00386153201383,
-      "lon": -122.29753752460815
-    },
-    {
-      "fireNumber": "2026-MNSUF-002959",
-      "name": "Twins Piles RX",
-      "state": "MN",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-23T13:07:26.000Z",
-      "lat": 47.96297550665706,
-      "lon": -91.9374248117312
-    },
-    {
-      "fireNumber": "2026-MTBFA-000098",
-      "name": "WILLOW",
-      "state": "MT",
-      "hectares": null,
-      "percentContained": null,
-      "cause": null,
-      "discoveryDate": "2026-11-29T07:45:00.000Z",
-      "lat": 48.559451076361825,
-      "lon": -113.03723558964266
-    },
-    {
-      "fireNumber": "2026-MTBFA-000097",
-      "name": "BOTTOM",
-      "state": "MT",
-      "hectares": null,
-      "percentContained": null,
-      "cause": null,
-      "discoveryDate": "2026-11-28T18:00:00.000Z",
-      "lat": 48.63139558853633,
-      "lon": -112.97501339350899
-    },
-    {
-      "fireNumber": "2026-MTBFA-000099",
-      "name": "CORONA",
-      "state": "MT",
-      "hectares": null,
-      "percentContained": null,
-      "cause": null,
-      "discoveryDate": "2026-12-02T01:00:00.000Z",
-      "lat": 48.54222887650323,
-      "lon": -113.02279118251587
-    },
-    {
-      "fireNumber": "2026-WAPCS-000187",
-      "name": "HALE",
-      "state": "WA",
-      "hectares": 0,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-01T20:08:59.000Z",
-      "lat": 46.524470492888106,
-      "lon": -122.94501573998747
-    },
-    {
-      "fireNumber": "2026-MIHMF-260478",
-      "name": "56th Street Piles RX",
-      "state": "MI",
-      "hectares": 4,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-03T13:59:46.000Z",
-      "lat": 43.890641288573505,
-      "lon": -85.9150054456568
-    },
-    {
-      "fireNumber": "2026-IDNCF-000668",
-      "name": "RX Lockout Timber sale PALRD",
-      "state": "ID",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-11-19T22:37:49.000Z",
-      "lat": 47.03207319314441,
-      "lon": -116.5721467508207
-    },
-    {
-      "fireNumber": "2026-IDMIS-001058",
-      "name": "RX Beauty Cedar",
-      "state": "ID",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-03T16:04:05.000Z",
-      "lat": 47.613639228691866,
-      "lon": -116.63576389368848
-    },
-    {
       "fireNumber": "2026-IDSCF-260197",
       "name": "Bartlett Creek RX",
       "state": "ID",
@@ -499,28 +345,6 @@
       "discoveryDate": "2026-10-06T15:32:00.000Z",
       "lat": 43.90000616265674,
       "lon": -114.20001267870708
-    },
-    {
-      "fireNumber": "2026-MTBRF-000432",
-      "name": "RX D3 TBH 33B",
-      "state": "MT",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-03T16:43:22.000Z",
-      "lat": 45.91145634326729,
-      "lon": -114.18173004931596
-    },
-    {
-      "fireNumber": "2026-MTHLF-000829",
-      "name": "Quartz Creek Piles RX",
-      "state": "MT",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-03T16:57:44.000Z",
-      "lat": 46.40550657896259,
-      "lon": -112.19717974074837
     },
     {
       "fireNumber": "2026-WACOF-002294",
