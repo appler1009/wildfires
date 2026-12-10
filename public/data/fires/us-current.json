@@ -3,7 +3,7 @@
   "licence": "US federal government work - public domain (17 U.S.C. §105)",
   "kind": "operational_live_reference",
   "note": "Limited to the 13 US states/territories bordering Canada. Percent-contained is NIFC's own containment metric, not a status code.",
-  "generatedAt": "2026-12-08T23:00:15.872Z",
+  "generatedAt": "2026-12-10T02:16:09.649Z",
   "points": [
     {
       "fireNumber": "2026-MTLNF-260544",
@@ -61,17 +61,6 @@
       "lon": -113.92434604619162
     },
     {
-      "fireNumber": "2026-MTMFD-260600",
-      "name": "RX MFD Cow Saddle Landings",
-      "state": "MT",
-      "hectares": 30.4,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-11-19T16:32:40.000Z",
-      "lat": 46.97955648755541,
-      "lon": -113.63089615815069
-    },
-    {
       "fireNumber": "2026-WACOF-002338",
       "name": "NP RX - MILL CREEK GNA",
       "state": "WA",
@@ -119,7 +108,7 @@
       "fireNumber": "2026-MTLNF-260595",
       "name": "RX D5 Little Thompson Handpiles",
       "state": "MT",
-      "hectares": 48.6,
+      "hectares": 60.7,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-11-18T16:59:00.000Z",
@@ -141,7 +130,7 @@
       "fireNumber": "2026-MTLNF-260609",
       "name": "RX D7 Deep Jam Grapple",
       "state": "MT",
-      "hectares": 41.7,
+      "hectares": 110.5,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-11-24T21:40:00.000Z",
@@ -171,21 +160,10 @@
       "lon": -115.75456342109221
     },
     {
-      "fireNumber": "2026-IDNCF-000651",
-      "name": "RX North Side Powell Unit 15 - PWRD",
-      "state": "ID",
-      "hectares": 7.7,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-10-28T15:04:22.000Z",
-      "lat": 46.527006336100115,
-      "lon": -114.7753802933113
-    },
-    {
       "fireNumber": "2026-IDCDD-000666",
       "name": "RX Buffalo Gulch CDD",
       "state": "ID",
-      "hectares": 10.1,
+      "hectares": 12.5,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-11-16T19:53:25.000Z",
@@ -240,23 +218,12 @@
       "fireNumber": "2026-WACOF-002294",
       "name": "REP RX - QUARTZ CE",
       "state": "WA",
-      "hectares": 6.1,
+      "hectares": 10.1,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-10-14T17:12:57.000Z",
       "lat": 48.54711408044662,
       "lon": -118.59656848306582
-    },
-    {
-      "fireNumber": "2026-MTBFA-000100",
-      "name": "HESSER",
-      "state": "MT",
-      "hectares": null,
-      "percentContained": null,
-      "cause": null,
-      "discoveryDate": "2026-12-05T17:30:00.000Z",
-      "lat": 48.786395555714925,
-      "lon": -113.40362462112951
     },
     {
       "fireNumber": "2026-MTBDF-266514",
@@ -273,7 +240,7 @@
       "fireNumber": "2026-IDSWS-001366",
       "name": "RX UPPER SHIRTS",
       "state": "ID",
-      "hectares": 60.7,
+      "hectares": 131.5,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-12-07T14:35:26.000Z",
@@ -339,16 +306,16 @@
       "fireNumber": "2026-MTBRF-000433",
       "name": "RX D3 TBH 23B",
       "state": "MT",
-      "hectares": null,
+      "hectares": 20.2,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-12-07T17:22:00.000Z",
-      "lat": 45.84183933603074,
-      "lon": -114.1950130381259
+      "lat": 45.95850634598564,
+      "lon": -114.19501306136998
     },
     {
       "fireNumber": "2026-WASPD-260953",
-      "name": "LOWER ENTIAT PILES RX",
+      "name": "LOWER ENTIAT 2 PILES RX",
       "state": "WA",
       "hectares": null,
       "percentContained": null,
@@ -468,17 +435,6 @@
       "lon": -116.63576389368848
     },
     {
-      "fireNumber": "2026-MTHDC-000833",
-      "name": "Harley Creek Piles RX",
-      "state": "MT",
-      "hectares": 0.2,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-08T16:00:08.000Z",
-      "lat": 46.950373766950136,
-      "lon": -110.76742954488599
-    },
-    {
       "fireNumber": "2026-MTBDF-266522",
       "name": "RX Maverick Piles",
       "state": "MT",
@@ -524,14 +480,14 @@
     },
     {
       "fireNumber": "2026-MTNWS-000656",
-      "name": "USE NEXT RX",
+      "name": "Red Hawk  RX",
       "state": "MT",
       "hectares": null,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-12-08T17:07:12.000Z",
-      "lat": 47.77861753969979,
-      "lon": -113.75890235991636
+      "lat": 48.823056558442566,
+      "lon": -114.34889672658909
     },
     {
       "fireNumber": "2026-IDSIS-265780",
@@ -548,7 +504,7 @@
       "fireNumber": "2026-MNSUF-002954",
       "name": "Caribou Rock Piles RX",
       "state": "MN",
-      "hectares": 7.3,
+      "hectares": 15.4,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-09-23T12:36:36.000Z",
@@ -559,7 +515,7 @@
       "fireNumber": "2026-MNSUF-003229",
       "name": "Hegman Piles RX",
       "state": "MN",
-      "hectares": null,
+      "hectares": 1,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-12-08T19:04:41.000Z",
@@ -653,6 +609,83 @@
       "discoveryDate": "2026-12-01T16:21:02.000Z",
       "lat": 47.502570802105495,
       "lon": -120.57432157871634
+    },
+    {
+      "fireNumber": "2026-MTNWS-000646",
+      "name": "STW HQ RX",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-11-30T15:37:00.000Z",
+      "lat": 48.53784251349956,
+      "lon": -114.57271570339331
+    },
+    {
+      "fireNumber": "2026-WASPD-002298",
+      "name": "SPD RX - BIG GOOSMUS",
+      "state": "WA",
+      "hectares": 40.5,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-10-16T14:54:54.000Z",
+      "lat": 48.99144210692353,
+      "lon": -118.60249059644194
+    },
+    {
+      "fireNumber": "2026-IDBOD-001185",
+      "name": "RX FOUR RIVERS PILE BURNING",
+      "state": "ID",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-09-24T16:05:00.000Z",
+      "lat": 44.009672999562106,
+      "lon": -116.08809606031602
+    },
+    {
+      "fireNumber": "2026-MTBDF-266512",
+      "name": "RX Wisdom Admin Pile Burn",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-04T18:08:10.000Z",
+      "lat": 45.6104063879193,
+      "lon": -113.44601284179413
+    },
+    {
+      "fireNumber": "2026-MTBFA-000102",
+      "name": "EXPRESS",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": null,
+      "discoveryDate": "2026-12-09T19:30:00.000Z",
+      "lat": 48.55722887873254,
+      "lon": -113.01279118394288
+    },
+    {
+      "fireNumber": "2026-MTMCD-000777",
+      "name": "Ayers Pond",
+      "state": "MT",
+      "hectares": 240,
+      "percentContained": 100,
+      "cause": "Natural",
+      "discoveryDate": "2026-09-03T02:06:00.000Z",
+      "lat": 46.650697289295394,
+      "lon": -104.83046110576839
+    },
+    {
+      "fireNumber": "2026-WASPD-260936",
+      "name": "LOWER ENTIAT PILES RX",
+      "state": "WA",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-11-12T17:46:54.000Z",
+      "lat": 47.738524839916685,
+      "lon": -120.35319659686769
     }
   ]
 }
