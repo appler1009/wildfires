@@ -3,7 +3,7 @@
   "licence": "US federal government work - public domain (17 U.S.C. §105)",
   "kind": "operational_live_reference",
   "note": "Limited to the 13 US states/territories bordering Canada. Percent-contained is NIFC's own containment metric, not a status code.",
-  "generatedAt": "2026-12-10T02:16:09.649Z",
+  "generatedAt": "2026-12-11T05:11:41.954Z",
   "points": [
     {
       "fireNumber": "2026-MTLNF-260544",
@@ -42,7 +42,7 @@
       "fireNumber": "2026-MTLNF-260556",
       "name": "RX D5 Henry Deemer",
       "state": "MT",
-      "hectares": 52.6,
+      "hectares": 64.8,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-11-03T14:46:00.000Z",
@@ -130,7 +130,7 @@
       "fireNumber": "2026-MTLNF-260609",
       "name": "RX D7 Deep Jam Grapple",
       "state": "MT",
-      "hectares": 110.5,
+      "hectares": 151,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-11-24T21:40:00.000Z",
@@ -259,28 +259,6 @@
       "lon": -114.18173004931596
     },
     {
-      "fireNumber": "2026-MTBDF-266515",
-      "name": "RX South Meadow Piles",
-      "state": "MT",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-07T16:13:03.000Z",
-      "lat": 45.42701952053404,
-      "lon": -111.86381247954463
-    },
-    {
-      "fireNumber": "2026-WASES-260952",
-      "name": "UPPER FALLS RX",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-07T17:13:00.000Z",
-      "lat": 46.58601669538767,
-      "lon": -121.06417545175326
-    },
-    {
       "fireNumber": "2026-WAMSF-000494",
       "name": "Electric",
       "state": "WA",
@@ -292,21 +270,10 @@
       "lon": -121.43531500612484
     },
     {
-      "fireNumber": "2026-MTHLF-000831",
-      "name": "Dry Wolf Admin Piles RX",
-      "state": "MT",
-      "hectares": 0.4,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-07T17:16:29.000Z",
-      "lat": 46.97800879338556,
-      "lon": -110.52072749642227
-    },
-    {
       "fireNumber": "2026-MTBRF-000433",
       "name": "RX D3 TBH 23B",
       "state": "MT",
-      "hectares": 20.2,
+      "hectares": 40.5,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-12-07T17:22:00.000Z",
@@ -325,17 +292,6 @@
       "lon": -120.22503356877583
     },
     {
-      "fireNumber": "2026-MTBDF-266517",
-      "name": "RX Slag-A-Melt Machine Piles",
-      "state": "MT",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-07T17:55:52.000Z",
-      "lat": 45.397506355225495,
-      "lon": -113.59051283007096
-    },
-    {
       "fireNumber": "2026-MTBDF-266516",
       "name": "RX Meadow Ck Piles",
       "state": "MT",
@@ -345,17 +301,6 @@
       "discoveryDate": "2026-12-07T17:47:59.000Z",
       "lat": 45.81112344546673,
       "lon": -113.03109579610552
-    },
-    {
-      "fireNumber": "2026-MTBDF-266518",
-      "name": "RX Pintler Face2 Landings",
-      "state": "MT",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-07T18:02:33.000Z",
-      "lat": 45.86722341684516,
-      "lon": -113.38112987880015
     },
     {
       "fireNumber": "2026-MTHLF-000832",
@@ -380,17 +325,6 @@
       "lon": -112.94307977375651
     },
     {
-      "fireNumber": "2026-MTBDF-266520",
-      "name": "RX Calvert Decks",
-      "state": "MT",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-07T20:25:34.000Z",
-      "lat": 45.84045643452136,
-      "lon": -113.17256283089226
-    },
-    {
       "fireNumber": "2026-MTBDF-266521",
       "name": "RX Moose Ck Landings",
       "state": "MT",
@@ -411,28 +345,6 @@
       "discoveryDate": "2026-12-03T19:00:00.000Z",
       "lat": 39.57080770778782,
       "lon": -82.1666709169802
-    },
-    {
-      "fireNumber": "2026-IDCDD-265847",
-      "name": "Happy Trails Rx",
-      "state": "ID",
-      "hectares": 4,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-04T15:05:22.000Z",
-      "lat": 45.1752470754939,
-      "lon": -116.31287631847806
-    },
-    {
-      "fireNumber": "2026-IDMIS-001058",
-      "name": "MIS RX Beauty Cedar",
-      "state": "ID",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-03T16:04:05.000Z",
-      "lat": 47.613639228691866,
-      "lon": -116.63576389368848
     },
     {
       "fireNumber": "2026-MTBDF-266522",
@@ -479,8 +391,8 @@
       "lon": -97.10661806402395
     },
     {
-      "fireNumber": "2026-MTNWS-000656",
-      "name": "Red Hawk  RX",
+      "fireNumber": "2026-MTFNF-000656",
+      "name": "GV Red Hawk  RX",
       "state": "MT",
       "hectares": null,
       "percentContained": null,
@@ -499,17 +411,6 @@
       "discoveryDate": "2026-10-06T22:59:20.000Z",
       "lat": 44.93503907857186,
       "lon": -116.07648022795351
-    },
-    {
-      "fireNumber": "2026-MNSUF-002954",
-      "name": "Caribou Rock Piles RX",
-      "state": "MN",
-      "hectares": 15.4,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-23T12:36:36.000Z",
-      "lat": 48.06145862743261,
-      "lon": -90.45527337963175
     },
     {
       "fireNumber": "2026-MNSUF-003229",
@@ -686,6 +587,149 @@
       "discoveryDate": "2026-11-12T17:46:54.000Z",
       "lat": 47.738524839916685,
       "lon": -120.35319659686769
+    },
+    {
+      "fireNumber": "2026-MIHMF-260479",
+      "name": "Chittenden Piles RX",
+      "state": "MI",
+      "hectares": 0.2,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-10T13:06:20.000Z",
+      "lat": 44.22189134152545,
+      "lon": -85.93950548946644
+    },
+    {
+      "fireNumber": "2026-MTNCA-000892",
+      "name": "Wood",
+      "state": "MT",
+      "hectares": 0.1,
+      "percentContained": null,
+      "cause": "Human",
+      "discoveryDate": "2026-12-09T22:57:00.000Z",
+      "lat": 45.62584001335971,
+      "lon": -106.6706223592345
+    },
+    {
+      "fireNumber": "2026-MTFNF-000657",
+      "name": "SL How Now Blowdown RX",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-10T15:36:58.000Z",
+      "lat": 47.94397354270527,
+      "lon": -113.85721341774372
+    },
+    {
+      "fireNumber": "2026-MTNWS-000658",
+      "name": "KU Cliff Lake RX",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-10T15:40:35.000Z",
+      "lat": 48.339006514341214,
+      "lon": -114.42301362554629
+    },
+    {
+      "fireNumber": "2026-MTNWS-000660",
+      "name": "KU Beaver Creek RX",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-10T15:47:41.000Z",
+      "lat": 48.35100651199269,
+      "lon": -114.45401363470539
+    },
+    {
+      "fireNumber": "2026-MTNWS-000659",
+      "name": "KU Tobie Creek RX",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-10T15:45:02.000Z",
+      "lat": 48.37400651393995,
+      "lon": -114.45201363974097
+    },
+    {
+      "fireNumber": "2026-WASES-260954",
+      "name": "INDIAN CAMP PILES RX",
+      "state": "WA",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-10T16:19:48.000Z",
+      "lat": 47.296325749987325,
+      "lon": -120.94599259318883
+    },
+    {
+      "fireNumber": "2026-MIHMF-260480",
+      "name": "Glennie Work Center Piles RX",
+      "state": "MI",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-10T16:36:51.000Z",
+      "lat": 44.56290852134047,
+      "lon": -83.72560484304796
+    },
+    {
+      "fireNumber": "2026-MTBDF-266515",
+      "name": "RX South Meadow Piles",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-07T16:13:03.000Z",
+      "lat": 45.42701952053404,
+      "lon": -111.86381247954463
+    },
+    {
+      "fireNumber": "2026-MTBRF-000434",
+      "name": "RX D3 Buckhorn GNA Landings",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-10T17:30:13.000Z",
+      "lat": 46.18333938934355,
+      "lon": -113.94668005673877
+    },
+    {
+      "fireNumber": "2026-MTBUD-266513",
+      "name": "RX Windy Rock Piles",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-04T19:41:18.000Z",
+      "lat": 46.64694654066494,
+      "lon": -112.80913291839973
+    },
+    {
+      "fireNumber": "2026-MNSUF-003208",
+      "name": "Matson Bay Piles RX",
+      "state": "MN",
+      "hectares": 4.5,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-11-25T22:22:54.000Z",
+      "lat": 47.8992084745233,
+      "lon": -92.25687489680692
+    },
+    {
+      "fireNumber": "2026-NDFTA-000893",
+      "name": "Birky",
+      "state": "ND",
+      "hectares": 12.1,
+      "percentContained": null,
+      "cause": "Human",
+      "discoveryDate": "2026-12-10T20:45:00.000Z",
+      "lat": 47.867785927743334,
+      "lon": -99.09778784748447
     }
   ]
 }
