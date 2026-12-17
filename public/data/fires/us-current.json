@@ -3,7 +3,7 @@
   "licence": "US federal government work - public domain (17 U.S.C. §105)",
   "kind": "operational_live_reference",
   "note": "Limited to the 13 US states/territories bordering Canada. Percent-contained is NIFC's own containment metric, not a status code.",
-  "generatedAt": "2026-12-16T20:44:06.004Z",
+  "generatedAt": "2026-12-17T17:35:54.747Z",
   "points": [
     {
       "fireNumber": "2026-NHWMF-000182",
@@ -20,7 +20,7 @@
       "fireNumber": "2026-MTLNF-260556",
       "name": "RX D5 Henry Deemer",
       "state": "MT",
-      "hectares": 89,
+      "hectares": 91.1,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-11-03T14:46:00.000Z",
@@ -31,7 +31,7 @@
       "fireNumber": "2026-MTLNF-260572",
       "name": "RX D5 Swampy Moth",
       "state": "MT",
-      "hectares": 77.7,
+      "hectares": 89.8,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-11-09T16:51:24.000Z",
@@ -83,17 +83,6 @@
       "lon": -116.05630509373225
     },
     {
-      "fireNumber": "2026-IDSCF-260197",
-      "name": "Bartlett Creek RX",
-      "state": "ID",
-      "hectares": 809.4,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-10-06T15:32:00.000Z",
-      "lat": 43.90000616265674,
-      "lon": -114.20001267870708
-    },
-    {
       "fireNumber": "2026-WACOF-002294",
       "name": "REP RX - QUARTZ CE",
       "state": "WA",
@@ -108,7 +97,7 @@
       "fireNumber": "2026-IDSWS-001366",
       "name": "RX UPPER SHIRTS",
       "state": "ID",
-      "hectares": 131.5,
+      "hectares": 212.5,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-12-07T14:35:26.000Z",
@@ -237,28 +226,6 @@
       "lon": -110.3294554282611
     },
     {
-      "fireNumber": "2026-NDFTA-000894",
-      "name": "Flapper 2",
-      "state": "ND",
-      "hectares": 0.5,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-12T19:30:00.000Z",
-      "lat": 47.978340961449796,
-      "lon": -98.85500980172151
-    },
-    {
-      "fireNumber": "2026-MTHLF-000838",
-      "name": "Elk Creek Piles Rx Unit 7",
-      "state": "MT",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-14T15:18:28.000Z",
-      "lat": 47.323406679362776,
-      "lon": -112.00001289025093
-    },
-    {
       "fireNumber": "2026-MTCES-000839",
       "name": "McCarty Creek Piles RX",
       "state": "MT",
@@ -372,7 +339,7 @@
       "fireNumber": "2026-MTNCD-000346",
       "name": "Judith Peak Pile RX",
       "state": "MT",
-      "hectares": null,
+      "hectares": 26.7,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-12-14T18:54:16.000Z",
@@ -416,7 +383,7 @@
       "fireNumber": "2026-MTBRF-000434",
       "name": "RX D3 Buckhorn GNA Landings",
       "state": "MT",
-      "hectares": 6.1,
+      "hectares": 12.1,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-12-10T17:30:13.000Z",
@@ -673,8 +640,8 @@
       "percentContained": null,
       "cause": "Human",
       "discoveryDate": "2026-12-15T15:57:00.000Z",
-      "lat": 45.63881301550945,
-      "lon": -106.66234435962244
+      "lat": 45.624924013992,
+      "lon": -106.66234435712585
     },
     {
       "fireNumber": "2026-IDCDD-001060",
@@ -911,7 +878,7 @@
       "fireNumber": "2026-WALRP-002341",
       "name": "LRP RX - DISTRICT WIDE PILE BURN",
       "state": "WA",
-      "hectares": null,
+      "hectares": 0.8,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-11-20T20:17:43.000Z",
@@ -1060,6 +1027,116 @@
       "discoveryDate": "2026-11-25T22:19:02.000Z",
       "lat": 47.31980842750023,
       "lon": -91.82362467508982
+    },
+    {
+      "fireNumber": "2026-MTNCA-000892",
+      "name": "Wood",
+      "state": "MT",
+      "hectares": 0.1,
+      "percentContained": null,
+      "cause": "Human",
+      "discoveryDate": "2026-12-09T22:57:00.000Z",
+      "lat": 45.604368009738444,
+      "lon": -106.68503935876323
+    },
+    {
+      "fireNumber": "2026-MTNCA-000896",
+      "name": "Pole",
+      "state": "MT",
+      "hectares": 0.1,
+      "percentContained": null,
+      "cause": "Human",
+      "discoveryDate": "2026-12-16T22:37:00.000Z",
+      "lat": 45.623007013863536,
+      "lon": -106.66142835656629
+    },
+    {
+      "fireNumber": "2026-MIMIA-260482",
+      "name": "St. Arnold Piles RX",
+      "state": "MI",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-17T13:26:07.000Z",
+      "lat": 46.813914586251954,
+      "lon": -88.48210659054953
+    },
+    {
+      "fireNumber": "2026-MIHMF-260483",
+      "name": "Peacock 159 Piles RX",
+      "state": "MI",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-17T13:49:30.000Z",
+      "lat": 44.147008335593284,
+      "lon": -85.82913844748794
+    },
+    {
+      "fireNumber": "2026-MIHMF-260484",
+      "name": "Au Sable 16 RX",
+      "state": "MI",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-17T14:03:52.000Z",
+      "lat": 44.469508502007585,
+      "lon": -83.79710485540787
+    },
+    {
+      "fireNumber": "2026-MIHMF-260357",
+      "name": "Lost Creek 9 RX",
+      "state": "MI",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-17T14:00:00.000Z",
+      "lat": 44.65228250694668,
+      "lon": -84.2550560176122
+    },
+    {
+      "fireNumber": "2026-AKDAS-001195",
+      "name": "2027 Delta Bison Range RX",
+      "state": "AK",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-17T15:04:09.000Z",
+      "lat": 63.89002723664557,
+      "lon": -145.35532612192063
+    },
+    {
+      "fireNumber": "2026-AKFAS-001124",
+      "name": "2026 Harding Lake RX",
+      "state": "AK",
+      "hectares": 0.1,
+      "percentContained": null,
+      "cause": "Human",
+      "discoveryDate": "2026-09-28T01:33:07.000Z",
+      "lat": 64.43988194399638,
+      "lon": -146.87765164416422
+    },
+    {
+      "fireNumber": "2026-AKTAS-001193",
+      "name": "2027 Tok Burn Pit RX",
+      "state": "AK",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-17T15:00:56.000Z",
+      "lat": 63.32853566690514,
+      "lon": -142.9941915591379
+    },
+    {
+      "fireNumber": "2026-AKFAS-001194",
+      "name": "2027 Creamer's Field RX",
+      "state": "AK",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-17T15:02:20.000Z",
+      "lat": 64.8841627733282,
+      "lon": -147.70875106814924
     }
   ]
 }
