@@ -3,7 +3,7 @@
   "licence": "US federal government work - public domain (17 U.S.C. §105)",
   "kind": "operational_live_reference",
   "note": "Limited to the 13 US states/territories bordering Canada. Percent-contained is NIFC's own containment metric, not a status code.",
-  "generatedAt": "2026-12-17T17:35:54.747Z",
+  "generatedAt": "2026-12-18T17:19:29.968Z",
   "points": [
     {
       "fireNumber": "2026-NHWMF-000182",
@@ -268,17 +268,6 @@
       "discoveryDate": "2026-12-03T16:57:44.000Z",
       "lat": 46.40550657896259,
       "lon": -112.19717974074837
-    },
-    {
-      "fireNumber": "2026-WASES-260955",
-      "name": "NAVARRE PILES RX",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-14T16:25:30.000Z",
-      "lat": 47.845955862537586,
-      "lon": -120.20323159679374
     },
     {
       "fireNumber": "2026-WAOLP-000722",
