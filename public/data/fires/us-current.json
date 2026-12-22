@@ -3,7 +3,7 @@
   "licence": "US federal government work - public domain (17 U.S.C. §105)",
   "kind": "operational_live_reference",
   "note": "Limited to the 13 US states/territories bordering Canada. Percent-contained is NIFC's own containment metric, not a status code.",
-  "generatedAt": "2026-12-21T20:44:41.439Z",
+  "generatedAt": "2026-12-22T18:41:51.947Z",
   "points": [
     {
       "fireNumber": "2026-NHWMF-000182",
@@ -204,17 +204,6 @@
       "lon": -91.84717463467909
     },
     {
-      "fireNumber": "2026-MNSUF-003239",
-      "name": "South Cross River Piles RX",
-      "state": "MN",
-      "hectares": 6.1,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-14T15:18:14.000Z",
-      "lat": 48.082458605982914,
-      "lon": -90.79459048624555
-    },
-    {
       "fireNumber": "2026-MNSUF-003238",
       "name": "Crooked Lake Pit Piles RX",
       "state": "MN",
@@ -224,17 +213,6 @@
       "discoveryDate": "2026-12-14T15:11:53.000Z",
       "lat": 47.61417552230911,
       "lon": -91.06805749482854
-    },
-    {
-      "fireNumber": "2026-MNSUF-003240",
-      "name": "East Bearskin Pit Piles RX",
-      "state": "MN",
-      "hectares": 20.2,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-14T15:22:00.000Z",
-      "lat": 48.03242562614628,
-      "lon": -90.41762436355138
     },
     {
       "fireNumber": "2026-MNSUF-003247",
@@ -268,17 +246,6 @@
       "discoveryDate": "2026-12-15T14:21:47.000Z",
       "lat": 47.66717540813266,
       "lon": -92.73254100022751
-    },
-    {
-      "fireNumber": "2026-MNSUF-003249",
-      "name": "Greenwood Pit Piles RX",
-      "state": "MN",
-      "hectares": 20.2,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-15T15:15:18.000Z",
-      "lat": 48.019391641797235,
-      "lon": -90.17205728654147
     },
     {
       "fireNumber": "2026-MNSUF-003248",
@@ -446,28 +413,6 @@
       "lon": -91.82362467508982
     },
     {
-      "fireNumber": "2026-IDBOF-001282",
-      "name": "RX FRENCH HAZARD WUI",
-      "state": "ID",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-10-22T17:15:55.000Z",
-      "lat": 44.5248390415685,
-      "lon": -116.10644615695021
-    },
-    {
-      "fireNumber": "2026-IDBOF-001182",
-      "name": "RX COTTON",
-      "state": "ID",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-23T23:32:41.000Z",
-      "lat": 44.302926011943555,
-      "lon": -116.22306413824799
-    },
-    {
       "fireNumber": "2026-NDFTA-000899",
       "name": "Bubbles",
       "state": "ND",
@@ -510,6 +455,94 @@
       "discoveryDate": "2026-12-14T15:11:00.000Z",
       "lat": 47.33180662160356,
       "lon": -112.58671301668038
+    },
+    {
+      "fireNumber": "2026-MTFHA-000175",
+      "name": "Valley Y",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": null,
+      "discoveryDate": "2026-09-30T01:00:00.000Z",
+      "lat": 47.2208394509198,
+      "lon": -114.19112432443775
+    },
+    {
+      "fireNumber": "2026-MTFHA-000177",
+      "name": "Sunrise",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": null,
+      "discoveryDate": "2026-10-07T22:30:00.000Z",
+      "lat": 47.45278641551423,
+      "lon": -114.71890348201009
+    },
+    {
+      "fireNumber": "2026-MTFHA-000178",
+      "name": "DONEY LANE",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": null,
+      "discoveryDate": "2026-10-14T02:00:00.000Z",
+      "lat": 47.08945045159622,
+      "lon": -114.07917927319981
+    },
+    {
+      "fireNumber": "2026-MTFHA-000179",
+      "name": "Bras",
+      "state": "MT",
+      "hectares": 683.1,
+      "percentContained": 100,
+      "cause": "Human",
+      "discoveryDate": "2026-10-17T21:00:00.000Z",
+      "lat": 47.27806201536095,
+      "lon": -114.5861245166759
+    },
+    {
+      "fireNumber": "2026-MTFHA-000180",
+      "name": "3 CHIEFS",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": null,
+      "discoveryDate": "2026-10-21T22:00:00.000Z",
+      "lat": 47.61139548986015,
+      "lon": -114.11528539537682
+    },
+    {
+      "fireNumber": "2026-MTHLF-000784",
+      "name": "Coyote Divide Piles Rx",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-10-13T19:20:49.000Z",
+      "lat": 46.954673768497415,
+      "lon": -110.75554554317209
+    },
+    {
+      "fireNumber": "2026-NDFTA-000902",
+      "name": "No Keys",
+      "state": "ND",
+      "hectares": 1.2,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-22T05:30:00.000Z",
+      "lat": 47.98028594940559,
+      "lon": -99.00028784188996
+    },
+    {
+      "fireNumber": "2026-MTFNF-000665",
+      "name": "SL Louie Landing RX",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-22T16:21:09.000Z",
+      "lat": 48.02346648891926,
+      "lon": -114.43601355445425
     }
   ]
 }
