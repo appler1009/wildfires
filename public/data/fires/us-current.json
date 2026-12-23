@@ -3,7 +3,7 @@
   "licence": "US federal government work - public domain (17 U.S.C. §105)",
   "kind": "operational_live_reference",
   "note": "Limited to the 13 US states/territories bordering Canada. Percent-contained is NIFC's own containment metric, not a status code.",
-  "generatedAt": "2026-12-22T18:41:51.947Z",
+  "generatedAt": "2026-12-23T18:36:58.555Z",
   "points": [
     {
       "fireNumber": "2026-NHWMF-000182",
@@ -116,39 +116,6 @@
       "lon": -104.83046110576839
     },
     {
-      "fireNumber": "2026-MNSUF-003208",
-      "name": "Matson Bay Piles RX",
-      "state": "MN",
-      "hectares": 23.1,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-11-25T22:22:54.000Z",
-      "lat": 47.8992084745233,
-      "lon": -92.25687489680692
-    },
-    {
-      "fireNumber": "2026-WAGPF-001410",
-      "name": "Huff GNA Piles RX - North",
-      "state": "WA",
-      "hectares": 16.2,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-14T16:37:10.000Z",
-      "lat": 46.45712259220749,
-      "lon": -121.97184757131123
-    },
-    {
-      "fireNumber": "2026-WAMRP-000968",
-      "name": "GARDA FALLS",
-      "state": "WA",
-      "hectares": 161.9,
-      "percentContained": 0,
-      "cause": "Natural",
-      "discoveryDate": "2026-08-24T20:03:11.000Z",
-      "lat": 46.92200564549415,
-      "lon": -121.71984763481304
-    },
-    {
       "fireNumber": "2026-MTBRF-000434",
       "name": "RX D3 Buckhorn GNA Landings",
       "state": "MT",
@@ -158,17 +125,6 @@
       "discoveryDate": "2026-12-10T17:30:13.000Z",
       "lat": 46.18333938934355,
       "lon": -113.94668005673877
-    },
-    {
-      "fireNumber": "2026-WAGPF-001291",
-      "name": "Sugar Piles RX - South",
-      "state": "WA",
-      "hectares": 6.5,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-10-27T19:29:12.000Z",
-      "lat": 45.97613859827863,
-      "lon": -121.6434644141149
     },
     {
       "fireNumber": "2026-WAGPF-001303",
@@ -193,28 +149,6 @@
       "lon": -121.9313814374374
     },
     {
-      "fireNumber": "2026-MNSUF-003234",
-      "name": "Grassy BD Piles RX",
-      "state": "MN",
-      "hectares": 20.2,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-14T14:41:11.000Z",
-      "lat": 47.01312538338384,
-      "lon": -91.84717463467909
-    },
-    {
-      "fireNumber": "2026-MNSUF-003238",
-      "name": "Crooked Lake Pit Piles RX",
-      "state": "MN",
-      "hectares": 20.2,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-14T15:11:53.000Z",
-      "lat": 47.61417552230911,
-      "lon": -91.06805749482854
-    },
-    {
       "fireNumber": "2026-MNSUF-003247",
       "name": "Fools Gold Piles RX",
       "state": "MN",
@@ -226,17 +160,6 @@
       "lon": -92.0560077705163
     },
     {
-      "fireNumber": "2026-MNSUF-003235",
-      "name": "North Arm BD Piles RX",
-      "state": "MN",
-      "hectares": 20.2,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-14T14:58:32.000Z",
-      "lat": 48.01409151497832,
-      "lon": -91.91759081413994
-    },
-    {
       "fireNumber": "2026-MNSUF-003246",
       "name": "14 BD Piles RX",
       "state": "MN",
@@ -246,17 +169,6 @@
       "discoveryDate": "2026-12-15T14:21:47.000Z",
       "lat": 47.66717540813266,
       "lon": -92.73254100022751
-    },
-    {
-      "fireNumber": "2026-MNSUF-003248",
-      "name": "Caribou Pit Piles RX",
-      "state": "MN",
-      "hectares": 20.2,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-15T15:13:27.000Z",
-      "lat": 47.70799156225213,
-      "lon": -90.68915739505573
     },
     {
       "fireNumber": "2026-IDBOF-001309",
@@ -543,6 +455,39 @@
       "discoveryDate": "2026-12-22T16:21:09.000Z",
       "lat": 48.02346648891926,
       "lon": -114.43601355445425
+    },
+    {
+      "fireNumber": "2026-WANWS-000202",
+      "name": "VAN ZANDT RX",
+      "state": "WA",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-22T20:16:16.000Z",
+      "lat": 48.781868694637865,
+      "lon": -122.16925016082054
+    },
+    {
+      "fireNumber": "2026-WANWS-000204",
+      "name": "CHUCKANUT CREEK RX",
+      "state": "WA",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-22T20:19:43.000Z",
+      "lat": 48.71016866620842,
+      "lon": -122.38875517791777
+    },
+    {
+      "fireNumber": "2026-WANWS-000203",
+      "name": "RED CABIN CREEK RX",
+      "state": "WA",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-22T20:18:12.000Z",
+      "lat": 48.55178170040068,
+      "lon": -122.01662507656191
     }
   ]
 }
