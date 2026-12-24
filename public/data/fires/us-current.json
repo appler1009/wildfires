@@ -3,7 +3,7 @@
   "licence": "US federal government work - public domain (17 U.S.C. §105)",
   "kind": "operational_live_reference",
   "note": "Limited to the 13 US states/territories bordering Canada. Percent-contained is NIFC's own containment metric, not a status code.",
-  "generatedAt": "2026-12-23T18:36:58.555Z",
+  "generatedAt": "2026-12-24T18:14:58.981Z",
   "points": [
     {
       "fireNumber": "2026-NHWMF-000182",
@@ -94,28 +94,6 @@
       "lon": -114.75203041588723
     },
     {
-      "fireNumber": "2026-WASPD-002298",
-      "name": "SPD RX - BIG GOOSMUS",
-      "state": "WA",
-      "hectares": 40.5,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-10-16T14:54:54.000Z",
-      "lat": 48.99144210692353,
-      "lon": -118.60249059644194
-    },
-    {
-      "fireNumber": "2026-MTMCD-000777",
-      "name": "Ayers Pond",
-      "state": "MT",
-      "hectares": 240,
-      "percentContained": 100,
-      "cause": "Natural",
-      "discoveryDate": "2026-09-03T02:06:00.000Z",
-      "lat": 46.650697289295394,
-      "lon": -104.83046110576839
-    },
-    {
       "fireNumber": "2026-MTBRF-000434",
       "name": "RX D3 Buckhorn GNA Landings",
       "state": "MT",
@@ -149,28 +127,6 @@
       "lon": -121.9313814374374
     },
     {
-      "fireNumber": "2026-MNSUF-003247",
-      "name": "Fools Gold Piles RX",
-      "state": "MN",
-      "hectares": 30.8,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-15T14:23:06.000Z",
-      "lat": 47.48675843351748,
-      "lon": -92.0560077705163
-    },
-    {
-      "fireNumber": "2026-MNSUF-003246",
-      "name": "14 BD Piles RX",
-      "state": "MN",
-      "hectares": 20.2,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-15T14:21:47.000Z",
-      "lat": 47.66717540813266,
-      "lon": -92.73254100022751
-    },
-    {
       "fireNumber": "2026-IDBOF-001309",
       "name": "RX D6 PILES",
       "state": "ID",
@@ -182,17 +138,6 @@
       "lon": -115.9222930386041
     },
     {
-      "fireNumber": "2026-IDCDD-001060",
-      "name": "CDD RX Misc Piles",
-      "state": "ID",
-      "hectares": 12.1,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-15T18:18:21.000Z",
-      "lat": 47.47650626718032,
-      "lon": -116.17234677343508
-    },
-    {
       "fireNumber": "2026-WASPS-000191",
       "name": "RX - HOOD CANAL",
       "state": "WA",
@@ -202,17 +147,6 @@
       "discoveryDate": "2026-11-17T14:45:00.000Z",
       "lat": 47.48802055231848,
       "lon": -122.86236794953372
-    },
-    {
-      "fireNumber": "2026-MTNWS-260596",
-      "name": "RX PLN Hell Roaring Marten",
-      "state": "MT",
-      "hectares": 34.4,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-11-18T18:44:08.000Z",
-      "lat": 47.75693841147294,
-      "lon": -114.98526660392918
     },
     {
       "fireNumber": "2026-IDNIA-001061",
@@ -323,17 +257,6 @@
       "discoveryDate": "2026-11-25T22:19:02.000Z",
       "lat": 47.31980842750023,
       "lon": -91.82362467508982
-    },
-    {
-      "fireNumber": "2026-NDFTA-000899",
-      "name": "Bubbles",
-      "state": "ND",
-      "hectares": 0.4,
-      "percentContained": null,
-      "cause": "Human",
-      "discoveryDate": "2026-12-21T02:15:00.000Z",
-      "lat": 47.976951960158516,
-      "lon": -98.86834280511796
     },
     {
       "fireNumber": "2026-MTCES-266527",
