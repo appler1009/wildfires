@@ -3,19 +3,8 @@
   "licence": "US federal government work - public domain (17 U.S.C. §105)",
   "kind": "operational_live_reference",
   "note": "Limited to the 13 US states/territories bordering Canada. Percent-contained is NIFC's own containment metric, not a status code.",
-  "generatedAt": "2026-12-29T19:34:24.544Z",
+  "generatedAt": "2026-12-30T23:32:50.843Z",
   "points": [
-    {
-      "fireNumber": "2026-NHWMF-000182",
-      "name": "Wild River",
-      "state": "NH",
-      "hectares": 332.3,
-      "percentContained": 100,
-      "cause": "Human",
-      "discoveryDate": "2026-11-01T17:15:00.000Z",
-      "lat": 44.330592038888476,
-      "lon": -71.031283701987
-    },
     {
       "fireNumber": "2026-MTLNF-260556",
       "name": "RX D5 Henry Deemer",
@@ -39,17 +28,6 @@
       "lon": -114.96873052339011
     },
     {
-      "fireNumber": "2026-MTLNF-260609",
-      "name": "RX D7 Deep Jam Grapple",
-      "state": "MT",
-      "hectares": 151,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-11-24T21:40:00.000Z",
-      "lat": 47.09903939272414,
-      "lon": -114.66923039418361
-    },
-    {
       "fireNumber": "2026-IDSWS-001366",
       "name": "RX UPPER SHIRTS",
       "state": "ID",
@@ -59,17 +37,6 @@
       "discoveryDate": "2026-12-07T14:35:26.000Z",
       "lat": 44.140267001124485,
       "lon": -116.19145110297747
-    },
-    {
-      "fireNumber": "2026-MTLNF-260581",
-      "name": "RX D7 Second Skinny Landings",
-      "state": "MT",
-      "hectares": 338.7,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-11-16T14:40:00.000Z",
-      "lat": 47.122723386200974,
-      "lon": -114.75203041588723
     },
     {
       "fireNumber": "2026-IDBOF-001309",
@@ -83,39 +50,6 @@
       "lon": -115.9222930386041
     },
     {
-      "fireNumber": "2026-MTLNF-260593",
-      "name": "RX D7 Johnson Camp Landings",
-      "state": "MT",
-      "hectares": 64.8,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-11-17T23:54:42.000Z",
-      "lat": 47.20050638680349,
-      "lon": -114.80644644375239
-    },
-    {
-      "fireNumber": "2026-MNSUF-003207",
-      "name": "Camphouse Salvage Piles RX",
-      "state": "MN",
-      "hectares": 68,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-11-25T22:19:02.000Z",
-      "lat": 47.31980842750023,
-      "lon": -91.82362467508982
-    },
-    {
-      "fireNumber": "2026-MTHLF-000841",
-      "name": "McKelvey Pile RX",
-      "state": "MT",
-      "hectares": 6.1,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-21T16:03:01.000Z",
-      "lat": 46.5000065959629,
-      "lon": -112.10917974132707
-    },
-    {
       "fireNumber": "2026-MTFHA-000179",
       "name": "Bras",
       "state": "MT",
@@ -125,28 +59,6 @@
       "discoveryDate": "2026-10-17T21:00:00.000Z",
       "lat": 47.27806201536095,
       "lon": -114.5861245166759
-    },
-    {
-      "fireNumber": "2026-MTBFA-000104",
-      "name": "KIPP",
-      "state": "MT",
-      "hectares": null,
-      "percentContained": null,
-      "cause": null,
-      "discoveryDate": "2026-12-22T18:00:00.000Z",
-      "lat": 48.61417338094479,
-      "lon": -113.03473560207775
-    },
-    {
-      "fireNumber": "2026-NDFBA-000776",
-      "name": "Wood Chips",
-      "state": "ND",
-      "hectares": 0,
-      "percentContained": null,
-      "cause": "Human",
-      "discoveryDate": "2026-09-02T21:25:00.000Z",
-      "lat": 47.94195167273368,
-      "lon": -102.13609367260047
     },
     {
       "fireNumber": "2026-NDSRA-000180",
@@ -493,7 +405,7 @@
       "fireNumber": "2026-MIHMF-260486",
       "name": "Luzerne Horse Camp Piles RX",
       "state": "MI",
-      "hectares": null,
+      "hectares": 6.9,
       "percentContained": null,
       "cause": "Undetermined",
       "discoveryDate": "2026-12-29T13:58:20.000Z",
@@ -501,169 +413,15 @@
       "lon": -84.28890502096758
     },
     {
-      "fireNumber": "2026-WACOF-002223",
-      "name": "3R RX - BULLDOG HP",
-      "state": "WA",
-      "hectares": 4,
+      "fireNumber": "2026-NDFTA-000906",
+      "name": "Three Leg",
+      "state": "ND",
+      "hectares": 0.2,
       "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-22T15:37:25.000Z",
-      "lat": 48.7769721207511,
-      "lon": -118.35926849714866
-    },
-    {
-      "fireNumber": "2026-WACOF-002294",
-      "name": "REP RX - QUARTZ CE",
-      "state": "WA",
-      "hectares": 10.1,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-10-14T17:12:57.000Z",
-      "lat": 48.54711408044662,
-      "lon": -118.59656848306582
-    },
-    {
-      "fireNumber": "2026-WACOF-002227",
-      "name": "3R RX - PASS MP",
-      "state": "WA",
-      "hectares": 23.5,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-22T15:37:00.000Z",
-      "lat": 48.58960710438197,
-      "lon": -118.4023984580988
-    },
-    {
-      "fireNumber": "2026-WACOF-002229",
-      "name": "3R RX - KRUMM MP",
-      "state": "WA",
-      "hectares": 202.4,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-22T15:37:52.000Z",
-      "lat": 48.40206218709336,
-      "lon": -117.5331432503428
-    },
-    {
-      "fireNumber": "2026-WACOF-002228",
-      "name": "3R RX - DRUMMOND MP",
-      "state": "WA",
-      "hectares": 261,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-22T15:37:48.000Z",
-      "lat": 48.40206218709336,
-      "lon": -117.5331432503428
-    },
-    {
-      "fireNumber": "2026-WACOF-002225",
-      "name": "3R RX - DAYLATE MP",
-      "state": "WA",
-      "hectares": 134.8,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-22T15:37:35.000Z",
-      "lat": 48.50341710853272,
-      "lon": -118.31521342066901
-    },
-    {
-      "fireNumber": "2026-WACOF-002231",
-      "name": "3R RX - DEADMAN RIDGE GNA",
-      "state": "WA",
-      "hectares": 27.9,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-22T15:38:00.000Z",
-      "lat": 48.6602871302686,
-      "lon": -118.20667343967791
-    },
-    {
-      "fireNumber": "2026-WACOF-002155",
-      "name": "TON RX - MUTTON HP",
-      "state": "WA",
-      "hectares": 144.9,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-01T16:11:07.000Z",
-      "lat": 48.61855695322195,
-      "lon": -119.78813471469341
-    },
-    {
-      "fireNumber": "2026-WACOF-002230",
-      "name": "3R RX - ROCKY MP",
-      "state": "WA",
-      "hectares": 259,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-22T15:37:56.000Z",
-      "lat": 48.38761717687124,
-      "lon": -117.61879326288974
-    },
-    {
-      "fireNumber": "2026-WACOF-002154",
-      "name": "TON RX - GNA HP",
-      "state": "WA",
-      "hectares": 51,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-01T16:10:58.000Z",
-      "lat": 48.689852039752246,
-      "lon": -119.04492460018261
-    },
-    {
-      "fireNumber": "2026-WACOF-002232",
-      "name": "3R RX - SILVER GNA",
-      "state": "WA",
-      "hectares": 52.6,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-22T15:38:11.000Z",
-      "lat": 48.93065022422388,
-      "lon": -117.50704937685664
-    },
-    {
-      "fireNumber": "2026-WACOF-002156",
-      "name": "TON RX - MT HULL LP",
-      "state": "WA",
-      "hectares": 158.6,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-01T16:11:17.000Z",
-      "lat": 48.90882702334106,
-      "lon": -119.30925970344934
-    },
-    {
-      "fireNumber": "2026-WACOF-002157",
-      "name": "TON RX - MT HULL HP",
-      "state": "WA",
-      "hectares": 191,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-01T16:11:00.000Z",
-      "lat": 48.865132020800154,
-      "lon": -119.3091696922359
-    },
-    {
-      "fireNumber": "2026-WACOF-002226",
-      "name": "3R RX - SHED MP",
-      "state": "WA",
-      "hectares": 64.8,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-22T15:37:40.000Z",
-      "lat": 48.8646371285824,
-      "lon": -118.33730951528557
-    },
-    {
-      "fireNumber": "2026-WACOF-002153",
-      "name": "TON RX - BAILEY LOST HP",
-      "state": "WA",
-      "hectares": 336.3,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-01T16:10:46.000Z",
-      "lat": 48.54801203247525,
-      "lon": -119.03354756252911
+      "cause": "Human",
+      "discoveryDate": "2026-12-27T21:45:00.000Z",
+      "lat": 48.021317965082496,
+      "lon": -98.87273981464284
     }
   ]
 }
