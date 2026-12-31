@@ -3,184 +3,8 @@
   "licence": "Open Government Licence - Ontario",
   "kind": "operational_live_reference",
   "note": "Points are area-weighted centroids of the published fire perimeter, not the exact incident location. Status code meaning (F/I) is an inferred reading, not from a published domain.",
-  "generatedAt": "2026-12-30T23:32:49.458Z",
+  "generatedAt": "2026-12-31T19:27:54.948Z",
   "points": [
-    {
-      "fireNumber": "THU034",
-      "hectares": 0.34838963,
-      "status": "F",
-      "dateMapped": "2026-07-07T00:00:00.000Z",
-      "lat": 48.403990801917224,
-      "lon": -89.61963096509069
-    },
-    {
-      "fireNumber": "FOR011",
-      "hectares": 3.79875266,
-      "status": "F",
-      "dateMapped": "2026-06-16T00:00:00.000Z",
-      "lat": 48.409093012700865,
-      "lon": -91.63031895327748
-    },
-    {
-      "fireNumber": "SLK059",
-      "hectares": 0.1106739,
-      "status": "F",
-      "dateMapped": "2026-07-09T00:00:00.000Z",
-      "lat": 50.24064104384386,
-      "lon": -90.16909784327812
-    },
-    {
-      "fireNumber": "KEN014",
-      "hectares": 2.69074261,
-      "status": "F",
-      "dateMapped": "2026-06-22T00:00:00.000Z",
-      "lat": 49.730621561217106,
-      "lon": -95.04443743160984
-    },
-    {
-      "fireNumber": "WAW009",
-      "hectares": 0.06528253,
-      "status": "F",
-      "dateMapped": "2026-07-07T00:00:00.000Z",
-      "lat": 49.55864618998113,
-      "lon": -85.71537249207049
-    },
-    {
-      "fireNumber": "DRY024",
-      "hectares": 1.6031329,
-      "status": "F",
-      "dateMapped": "2026-07-09T00:00:00.000Z",
-      "lat": 49.82848309115837,
-      "lon": -92.8531417463956
-    },
-    {
-      "fireNumber": "DRY001",
-      "hectares": 0.19228436,
-      "status": "F",
-      "dateMapped": "2026-04-27T00:00:00.000Z",
-      "lat": 49.815283438108466,
-      "lon": -92.8694392089887
-    },
-    {
-      "fireNumber": "KEN007",
-      "hectares": 1,
-      "status": "F",
-      "dateMapped": "2026-05-28T00:00:00.000Z",
-      "lat": 49.695499237295714,
-      "lon": -95.06666275614008
-    },
-    {
-      "fireNumber": "DRY008",
-      "hectares": 0.01811586,
-      "status": "F",
-      "dateMapped": "2026-05-28T00:00:00.000Z",
-      "lat": 49.41382623889082,
-      "lon": -91.62790641854704
-    },
-    {
-      "fireNumber": "KEN008",
-      "hectares": 0.01647048,
-      "status": "F",
-      "dateMapped": "2026-05-31T00:00:00.000Z",
-      "lat": 49.72768887048577,
-      "lon": -95.02069170379723
-    },
-    {
-      "fireNumber": "KEN009",
-      "hectares": 1.99547031,
-      "status": "F",
-      "dateMapped": "2026-06-01T00:00:00.000Z",
-      "lat": 49.94063719194428,
-      "lon": -94.82859679548211
-    },
-    {
-      "fireNumber": "THU016",
-      "hectares": 6.60048782,
-      "status": "F",
-      "dateMapped": "2026-05-28T00:00:00.000Z",
-      "lat": 48.71462983486741,
-      "lon": -90.08547250026704
-    },
-    {
-      "fireNumber": "SLK034",
-      "hectares": 17.50499191,
-      "status": "F",
-      "dateMapped": "2026-06-29T00:00:00.000Z",
-      "lat": 53.3999050447108,
-      "lon": -91.50322214573247
-    },
-    {
-      "fireNumber": "KEN013",
-      "hectares": 0.46468136,
-      "status": "F",
-      "dateMapped": "2026-06-05T00:00:00.000Z",
-      "lat": 49.71541115106934,
-      "lon": -94.5292881740153
-    },
-    {
-      "fireNumber": "HAL012",
-      "hectares": 0.71987353,
-      "status": "F",
-      "dateMapped": "2026-06-26T00:00:00.000Z",
-      "lat": 45.21929485443258,
-      "lon": -78.86353157282555
-    },
-    {
-      "fireNumber": "COC014",
-      "hectares": 52.29992685,
-      "status": "I",
-      "dateMapped": "2026-08-28T00:00:00.000Z",
-      "lat": 56.089089694803114,
-      "lon": -88.92645466581317
-    },
-    {
-      "fireNumber": "DRY019",
-      "hectares": 0.04589645,
-      "status": "F",
-      "dateMapped": "2026-06-27T00:00:00.000Z",
-      "lat": 49.723196586371905,
-      "lon": -93.07158728687205
-    },
-    {
-      "fireNumber": "COC013",
-      "hectares": 1.73227907,
-      "status": "I",
-      "dateMapped": "2026-08-28T00:00:00.000Z",
-      "lat": 55.56972955375584,
-      "lon": -88.44261883483067
-    },
-    {
-      "fireNumber": "COC022",
-      "hectares": 495.19445699,
-      "status": "I",
-      "dateMapped": "2026-08-28T00:00:00.000Z",
-      "lat": 55.263720540121895,
-      "lon": -87.09847546928103
-    },
-    {
-      "fireNumber": "COC054",
-      "hectares": 21.36599816,
-      "status": "I",
-      "dateMapped": "2026-08-28T00:00:00.000Z",
-      "lat": 54.9731867322463,
-      "lon": -84.59548926821869
-    },
-    {
-      "fireNumber": "COC016",
-      "hectares": 30.94881337,
-      "status": "I",
-      "dateMapped": "2026-08-28T00:00:00.000Z",
-      "lat": 55.90988311610948,
-      "lon": -88.24258743151053
-    },
-    {
-      "fireNumber": "WAW024",
-      "hectares": 0.00617708,
-      "status": "F",
-      "dateMapped": "2026-07-20T00:00:00.000Z",
-      "lat": 47.686654368137695,
-      "lon": -84.8036540958851
-    },
     {
       "fireNumber": "KEN002",
       "hectares": 0.19813102,
@@ -332,6 +156,118 @@
       "dateMapped": "2026-08-28T00:00:00.000Z",
       "lat": 55.00570261322616,
       "lon": -85.01107605152009
+    },
+    {
+      "fireNumber": "THU034",
+      "hectares": 0.34838963,
+      "status": "F",
+      "dateMapped": "2026-07-07T00:00:00.000Z",
+      "lat": 48.403990801917224,
+      "lon": -89.61963096509069
+    },
+    {
+      "fireNumber": "FOR011",
+      "hectares": 3.79875266,
+      "status": "F",
+      "dateMapped": "2026-06-16T00:00:00.000Z",
+      "lat": 48.409093012700865,
+      "lon": -91.63031895327748
+    },
+    {
+      "fireNumber": "SLK059",
+      "hectares": 0.1106739,
+      "status": "F",
+      "dateMapped": "2026-07-09T00:00:00.000Z",
+      "lat": 50.24064104384386,
+      "lon": -90.16909784327812
+    },
+    {
+      "fireNumber": "KEN014",
+      "hectares": 2.69074261,
+      "status": "F",
+      "dateMapped": "2026-06-22T00:00:00.000Z",
+      "lat": 49.730621561217106,
+      "lon": -95.04443743160984
+    },
+    {
+      "fireNumber": "WAW009",
+      "hectares": 0.06528253,
+      "status": "F",
+      "dateMapped": "2026-07-07T00:00:00.000Z",
+      "lat": 49.55864618998113,
+      "lon": -85.71537249207049
+    },
+    {
+      "fireNumber": "DRY024",
+      "hectares": 1.6031329,
+      "status": "F",
+      "dateMapped": "2026-07-09T00:00:00.000Z",
+      "lat": 49.82848309115837,
+      "lon": -92.8531417463956
+    },
+    {
+      "fireNumber": "DRY001",
+      "hectares": 0.19228436,
+      "status": "F",
+      "dateMapped": "2026-04-27T00:00:00.000Z",
+      "lat": 49.815283438108466,
+      "lon": -92.8694392089887
+    },
+    {
+      "fireNumber": "KEN007",
+      "hectares": 1,
+      "status": "F",
+      "dateMapped": "2026-05-28T00:00:00.000Z",
+      "lat": 49.695499237295714,
+      "lon": -95.06666275614008
+    },
+    {
+      "fireNumber": "DRY008",
+      "hectares": 0.01811586,
+      "status": "F",
+      "dateMapped": "2026-05-28T00:00:00.000Z",
+      "lat": 49.41382623889082,
+      "lon": -91.62790641854704
+    },
+    {
+      "fireNumber": "KEN008",
+      "hectares": 0.01647048,
+      "status": "F",
+      "dateMapped": "2026-05-31T00:00:00.000Z",
+      "lat": 49.72768887048577,
+      "lon": -95.02069170379723
+    },
+    {
+      "fireNumber": "KEN009",
+      "hectares": 1.99547031,
+      "status": "F",
+      "dateMapped": "2026-06-01T00:00:00.000Z",
+      "lat": 49.94063719194428,
+      "lon": -94.82859679548211
+    },
+    {
+      "fireNumber": "THU016",
+      "hectares": 6.60048782,
+      "status": "F",
+      "dateMapped": "2026-05-28T00:00:00.000Z",
+      "lat": 48.71462983486741,
+      "lon": -90.08547250026704
+    },
+    {
+      "fireNumber": "SLK034",
+      "hectares": 17.50499191,
+      "status": "F",
+      "dateMapped": "2026-06-29T00:00:00.000Z",
+      "lat": 53.3999050447108,
+      "lon": -91.50322214573247
+    },
+    {
+      "fireNumber": "KEN013",
+      "hectares": 0.46468136,
+      "status": "F",
+      "dateMapped": "2026-06-05T00:00:00.000Z",
+      "lat": 49.71541115106934,
+      "lon": -94.5292881740153
     },
     {
       "fireNumber": "COC024",
@@ -684,6 +620,70 @@
       "dateMapped": "2026-06-11T00:00:00.000Z",
       "lat": 46.20824943771809,
       "lon": -77.99550649934802
+    },
+    {
+      "fireNumber": "HAL012",
+      "hectares": 0.71987353,
+      "status": "F",
+      "dateMapped": "2026-06-26T00:00:00.000Z",
+      "lat": 45.21929485443258,
+      "lon": -78.86353157282555
+    },
+    {
+      "fireNumber": "COC014",
+      "hectares": 52.29992685,
+      "status": "I",
+      "dateMapped": "2026-08-28T00:00:00.000Z",
+      "lat": 56.089089694803114,
+      "lon": -88.92645466581317
+    },
+    {
+      "fireNumber": "DRY019",
+      "hectares": 0.04589645,
+      "status": "F",
+      "dateMapped": "2026-06-27T00:00:00.000Z",
+      "lat": 49.723196586371905,
+      "lon": -93.07158728687205
+    },
+    {
+      "fireNumber": "COC013",
+      "hectares": 1.73227907,
+      "status": "I",
+      "dateMapped": "2026-08-28T00:00:00.000Z",
+      "lat": 55.56972955375584,
+      "lon": -88.44261883483067
+    },
+    {
+      "fireNumber": "COC022",
+      "hectares": 495.19445699,
+      "status": "I",
+      "dateMapped": "2026-08-28T00:00:00.000Z",
+      "lat": 55.263720540121895,
+      "lon": -87.09847546928103
+    },
+    {
+      "fireNumber": "COC054",
+      "hectares": 21.36599816,
+      "status": "I",
+      "dateMapped": "2026-08-28T00:00:00.000Z",
+      "lat": 54.9731867322463,
+      "lon": -84.59548926821869
+    },
+    {
+      "fireNumber": "COC016",
+      "hectares": 30.94881337,
+      "status": "I",
+      "dateMapped": "2026-08-28T00:00:00.000Z",
+      "lat": 55.90988311610948,
+      "lon": -88.24258743151053
+    },
+    {
+      "fireNumber": "WAW024",
+      "hectares": 0.00617708,
+      "status": "F",
+      "dateMapped": "2026-07-20T00:00:00.000Z",
+      "lat": 47.686654368137695,
+      "lon": -84.8036540958851
     },
     {
       "fireNumber": "KEN015",
