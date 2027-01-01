@@ -3,7 +3,7 @@
   "licence": "US federal government work - public domain (17 U.S.C. §105)",
   "kind": "operational_live_reference",
   "note": "Limited to the 13 US states/territories bordering Canada. Percent-contained is NIFC's own containment metric, not a status code.",
-  "generatedAt": "2026-12-31T19:27:56.310Z",
+  "generatedAt": "2027-01-01T19:24:38.102Z",
   "points": [
     {
       "fireNumber": "2026-IDSWS-001366",
@@ -39,28 +39,6 @@
       "lon": -114.5861245166759
     },
     {
-      "fireNumber": "2026-NDFTA-000904",
-      "name": "Clear Water",
-      "state": "ND",
-      "hectares": 0.4,
-      "percentContained": null,
-      "cause": "Human",
-      "discoveryDate": "2026-12-26T22:30:00.000Z",
-      "lat": 47.97834096140287,
-      "lon": -98.85556580187402
-    },
-    {
-      "fireNumber": "2026-NDFTA-000905",
-      "name": "Two Step",
-      "state": "ND",
-      "hectares": 0.2,
-      "percentContained": null,
-      "cause": "Human",
-      "discoveryDate": "2026-12-26T23:30:00.000Z",
-      "lat": 47.988877958254335,
-      "lon": -98.90774981815598
-    },
-    {
       "fireNumber": "2026-MNBNR-003257",
       "name": "Edwards SE RX",
       "state": "MN",
@@ -81,204 +59,6 @@
       "discoveryDate": "2026-10-21T16:26:00.000Z",
       "lat": 47.019558083992635,
       "lon": -95.86480879960735
-    },
-    {
-      "fireNumber": "2026-WAMSF-000713",
-      "name": "Beckler Pit Admin Rx",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-01T20:29:38.000Z",
-      "lat": 47.72950573252358,
-      "lon": -121.33418176027222
-    },
-    {
-      "fireNumber": "2026-WAMSF-000637",
-      "name": "Humpback RX Piles",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-09-23T16:28:09.000Z",
-      "lat": 47.37787269327588,
-      "lon": -121.51468170662628
-    },
-    {
-      "fireNumber": "2026-WAMSF-000714",
-      "name": "Cashman Rx",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-01T20:34:52.000Z",
-      "lat": 47.72583872430169,
-      "lon": -121.407514771556
-    },
-    {
-      "fireNumber": "2026-WAOLP-000698",
-      "name": "Hurricane Ridge RX",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-11-03T15:10:47.000Z",
-      "lat": 47.97405550611164,
-      "lon": -123.4957311665102
-    },
-    {
-      "fireNumber": "2026-WAOLP-000685",
-      "name": "Hoh Pile RX",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-10-20T16:27:43.000Z",
-      "lat": 47.84328844696213,
-      "lon": -123.97039820685268
-    },
-    {
-      "fireNumber": "2026-WANCP-000670",
-      "name": "Hozomeen Piles RX",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-10-09T17:56:30.000Z",
-      "lat": 48.97228882748689,
-      "lon": -121.08303202955601
-    },
-    {
-      "fireNumber": "2026-WAMSF-000701",
-      "name": "Verlot Pile RX",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-11-04T18:55:49.000Z",
-      "lat": 48.09312370315376,
-      "lon": -121.77979292246167
-    },
-    {
-      "fireNumber": "2026-WANCP-000669",
-      "name": "Lightning Creek Piles RX",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-10-09T17:55:11.000Z",
-      "lat": 48.8771228294227,
-      "lon": -121.02166499435238
-    },
-    {
-      "fireNumber": "2026-WAOLF-000705",
-      "name": "Upper Queets Admin Pile RX",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-11-16T19:03:03.000Z",
-      "lat": 47.60187242855274,
-      "lon": -124.03518215765193
-    },
-    {
-      "fireNumber": "2026-WAOLP-000695",
-      "name": "Queets Admin Pile Rx",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-11-02T15:25:00.000Z",
-      "lat": 47.55025540604266,
-      "lon": -124.21663217244058
-    },
-    {
-      "fireNumber": "2026-WAOLP-000715",
-      "name": "Sol Duc Admin Pile RX",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-12-02T16:15:15.000Z",
-      "lat": 47.980005463701836,
-      "lon": -123.87709822650929
-    },
-    {
-      "fireNumber": "2026-WAMSF-000699",
-      "name": "Baker Lake Rx",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-11-03T15:41:47.000Z",
-      "lat": 48.7344227478691,
-      "lon": -121.67813206766475
-    },
-    {
-      "fireNumber": "2026-WAMSF-000700",
-      "name": "Darrington Pile RX",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-11-04T17:08:39.000Z",
-      "lat": 48.26132073188525,
-      "lon": -121.60124393479674
-    },
-    {
-      "fireNumber": "2026-WAMSF-000696",
-      "name": "Green Grouse RX",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-11-02T15:44:23.000Z",
-      "lat": 48.140924701058836,
-      "lon": -121.8213569411193
-    },
-    {
-      "fireNumber": "2026-WAOLF-000677",
-      "name": "Forks Pile RX",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-10-14T20:45:03.000Z",
-      "lat": 48.01811642102119,
-      "lon": -124.27258929584859
-    },
-    {
-      "fireNumber": "2026-WAOLF-000678",
-      "name": "Quinault Pile RX",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-10-14T20:48:36.000Z",
-      "lat": 47.55584842739084,
-      "lon": -124.02625514516717
-    },
-    {
-      "fireNumber": "2026-WAOLP-000712",
-      "name": "Quinault Admin Pile RX",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-11-23T16:27:36.000Z",
-      "lat": 47.51700545189484,
-      "lon": -123.78801509970046
-    },
-    {
-      "fireNumber": "2026-WAOLP-000692",
-      "name": "MORA Pile RX",
-      "state": "WA",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-10-27T15:52:44.000Z",
-      "lat": 47.92277237803668,
-      "lon": -124.61746532352201
     },
     {
       "fireNumber": "2026-IDBOF-001171",
@@ -303,17 +83,6 @@
       "lon": -116.05630509373225
     },
     {
-      "fireNumber": "2026-IDBOD-001315",
-      "name": "RX PARADIGM FUEL BREAKS",
-      "state": "ID",
-      "hectares": null,
-      "percentContained": null,
-      "cause": "Undetermined",
-      "discoveryDate": "2026-10-30T16:04:53.000Z",
-      "lat": 43.393119952042824,
-      "lon": -116.02130094070496
-    },
-    {
       "fireNumber": "2026-IDBOD-001185",
       "name": "RX FOUR RIVERS PILE BURNING",
       "state": "ID",
@@ -325,28 +94,6 @@
       "lon": -116.08303305981006
     },
     {
-      "fireNumber": "2026-NDFTA-000906",
-      "name": "Three Leg",
-      "state": "ND",
-      "hectares": 0.2,
-      "percentContained": null,
-      "cause": "Human",
-      "discoveryDate": "2026-12-27T21:45:00.000Z",
-      "lat": 48.021317965082496,
-      "lon": -98.87273981464284
-    },
-    {
-      "fireNumber": "2026-MTCRA-261624",
-      "name": "Pryor Gap Road",
-      "state": "MT",
-      "hectares": 0,
-      "percentContained": null,
-      "cause": "Human",
-      "discoveryDate": "2026-12-31T05:34:00.000Z",
-      "lat": 45.40124682071118,
-      "lon": -108.56112175416939
-    },
-    {
       "fireNumber": "2026-MTBUD-266513",
       "name": "RX Windy Rock Piles",
       "state": "MT",
@@ -356,6 +103,127 @@
       "discoveryDate": "2026-12-04T19:41:18.000Z",
       "lat": 46.64694654066494,
       "lon": -112.80913291839973
+    },
+    {
+      "fireNumber": "2026-MTHLF-000838",
+      "name": "Elk Creek Piles Rx Unit 7",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-14T15:18:28.000Z",
+      "lat": 47.323406679362776,
+      "lon": -112.00001289025093
+    },
+    {
+      "fireNumber": "2026-MTBRF-000428",
+      "name": "RX D2 Tin Cup",
+      "state": "MT",
+      "hectares": 86,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-11-17T15:43:06.000Z",
+      "lat": 46.00200634689083,
+      "lon": -114.22368007582207
+    },
+    {
+      "fireNumber": "2026-MTBRF-000421",
+      "name": "RX D2 Trapper Bunkhouse 101 23B",
+      "state": "MT",
+      "hectares": 36.8,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-11-02T22:57:43.000Z",
+      "lat": 45.95000634373142,
+      "lon": -114.21074606281772
+    },
+    {
+      "fireNumber": "2026-MTBRF-000429",
+      "name": "RX D2 Trapper Bunkhouse 123 124",
+      "state": "MT",
+      "hectares": 29.1,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-11-18T14:36:09.000Z",
+      "lat": 45.93933934467752,
+      "lon": -114.19168005687145
+    },
+    {
+      "fireNumber": "2026-MTBRF-000417",
+      "name": "RX D4 West Fork Hand Piles South",
+      "state": "MT",
+      "hectares": 204.8,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-10-23T22:42:01.000Z",
+      "lat": 45.563502299858705,
+      "lon": -114.3222070087436
+    },
+    {
+      "fireNumber": "2026-MTBRF-000427",
+      "name": "RX D2 Como Horse Lick 1 43",
+      "state": "MT",
+      "hectares": 27.5,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-11-17T15:40:56.000Z",
+      "lat": 46.06703934921079,
+      "lon": -114.25634609544026
+    },
+    {
+      "fireNumber": "2026-MTBRF-000434",
+      "name": "RX D3 Buckhorn GNA Landings",
+      "state": "MT",
+      "hectares": 14.2,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-12-10T17:30:13.000Z",
+      "lat": 46.18333938934355,
+      "lon": -113.94668005673877
+    },
+    {
+      "fireNumber": "2026-MTSWS-260614",
+      "name": "RX MSO West Morrison Landing Piles",
+      "state": "MT",
+      "hectares": null,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-11-30T15:56:26.000Z",
+      "lat": 46.895576491160995,
+      "lon": -113.52452311846031
+    },
+    {
+      "fireNumber": "2026-MTLNF-260609",
+      "name": "RX D7 Deep Jam Grapple",
+      "state": "MT",
+      "hectares": 165.1,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-11-24T21:40:00.000Z",
+      "lat": 47.09903939272414,
+      "lon": -114.66923039418361
+    },
+    {
+      "fireNumber": "2026-MTMFD-260613",
+      "name": "RX MFD Chamberlan",
+      "state": "MT",
+      "hectares": 2,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-11-30T14:38:11.000Z",
+      "lat": 46.95143652022881,
+      "lon": -113.27978307988887
+    },
+    {
+      "fireNumber": "2026-MTLNF-260570",
+      "name": "RX D6 Horseshoe West 29a",
+      "state": "MT",
+      "hectares": 10.1,
+      "percentContained": null,
+      "cause": "Undetermined",
+      "discoveryDate": "2026-11-09T14:40:32.000Z",
+      "lat": 47.14780652260398,
+      "lon": -113.42064615098539
     }
   ]
 }

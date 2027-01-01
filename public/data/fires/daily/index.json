@@ -2,12 +2,8 @@
   "source": "Natural Resources Canada / CWFIS - satellite-detected hotspots (Canada + US border states)",
   "licence": "Open Government Licence - Canada",
   "note": "Satellite hotspot detections grid-clustered to ~11km cells per day, across Canada and the 13 US states/territories bordering it. Reflects detected thermal activity, not official incident boundaries or status - cross-reference with the BC/Ontario/Quebec status layers where available.",
-  "generatedAt": "2026-12-31T19:28:13.847Z",
+  "generatedAt": "2027-01-01T19:24:52.705Z",
   "days": [
-    {
-      "date": "2025-12-31",
-      "count": 88
-    },
     {
       "date": "2026-01-01",
       "count": 50
@@ -963,22 +959,6 @@
     {
       "date": "2026-08-27",
       "count": 22297
-    },
-    {
-      "date": "2026-08-28",
-      "count": 2426
-    },
-    {
-      "date": "2026-08-29",
-      "count": 1347
-    },
-    {
-      "date": "2026-08-30",
-      "count": 708
-    },
-    {
-      "date": "2026-08-31",
-      "count": 1411
     }
   ]
 }
